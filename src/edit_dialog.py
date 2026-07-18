@@ -80,7 +80,7 @@ class EditDialog(Adw.Dialog):
             delete = Gtk.Button(
                 label="Remove Service",
                 css_classes=["destructive-action"],
-                halign=Gtk.Align.center,
+                halign=Gtk.Align.CENTER,
                 margin_top=12,
             )
             delete.connect("clicked", self._delete)

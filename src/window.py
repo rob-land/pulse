@@ -71,14 +71,14 @@ class PulseWindow(Adw.ApplicationWindow):
         )
         empty_btn = Gtk.Button(label="Add a Service",
                                css_classes=["suggested-action", "pill"],
-                               halign=Gtk.Align.center)
+                               halign=Gtk.Align.CENTER)
         empty_btn.connect("clicked", lambda *_: self._open_editor(None))
         self._empty.set_child(empty_btn)
         self._stack.add_named(self._empty, "empty")
 
         self._list = Gtk.ListBox(css_classes=["boxed-list"],
                                  selection_mode=Gtk.SelectionMode.NONE,
-                                 valign=Gtk.Align.start)
+                                 valign=Gtk.Align.START)
         self._list.connect("row-activated", self._row_activated)
         clamp = Adw.Clamp(child=self._list, maximum_size=560,
                           margin_top=18, margin_bottom=18,
