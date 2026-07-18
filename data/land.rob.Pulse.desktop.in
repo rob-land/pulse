@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Pulse
+Comment=Is your homelab up?
+Exec=pulse
+Icon=land.rob.Pulse
+Terminal=false
+Type=Application
+Categories=Network;Monitor;GNOME;GTK;
+Keywords=uptime;status;monitor;selfhosted;homelab;
+X-Purism-FormFactor=Workstation;Mobile;

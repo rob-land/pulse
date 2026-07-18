@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>land.rob.Pulse</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Pulse</name>
+  <summary>Is your homelab up?</summary>
+  <description>
+    <p>
+      A small status board for the things you self-host. Add HTTP(S) or
+      TCP checks for Jellyfin, Seafile, Paperless-ngx, your XMPP server,
+      your router - whatever - and see at a glance what is up, how fast
+      it responded, and its recent uptime. Sends a notification when a
+      service goes down.
+    </p>
+    <p>
+      Adaptive: works on the desktop and on Linux phones running Phosh.
+    </p>
+  </description>
+  <launchable type="desktop-id">land.rob.Pulse.desktop</launchable>
+  <requires>
+    <display_length compare="ge">360</display_length>
+  </requires>
+  <recommends>
+    <control>touch</control>
+    <control>pointing</control>
+    <control>keyboard</control>
+  </recommends>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.1.0" date="2026-07-17"/>
+  </releases>
+</component>

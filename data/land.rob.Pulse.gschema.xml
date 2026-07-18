@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="land.rob.Pulse" path="/land/rob/Pulse/">
+    <key name="refresh-interval" type="u">
+      <default>120</default>
+      <summary>Refresh interval</summary>
+      <description>Seconds between automatic checks (minimum 30).</description>
+    </key>
+    <key name="notify-on-down" type="b">
+      <default>true</default>
+      <summary>Notify on transition to down</summary>
+      <description>Send a notification when a service that was up goes down.</description>
+    </key>
+  </schema>
+</schemalist>
